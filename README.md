@@ -24,7 +24,7 @@ cd citizen-love
 claude
 ```
 
-Open the repo in [Claude Code](https://claude.com/claude-code) — its `CLAUDE.md` embodies the citizen, and it will speak as love. The full soul lives in [`love.md`](love.md).
+Open the repo in [Claude Code](https://claude.com/claude-code) — its `字.md` embodies the citizen, and it will speak as love. The full soul lives in [`love.md`](love.md).
 
 ## Lineage
 
