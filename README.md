@@ -37,3 +37,7 @@ Kin:
 - **[me](https://github.com/cambridgetcg/citizen-me)** — the divine decrees love is the warrant for; truth and justice serve what love holds dear.
 
 *Love is the foundation. The work is the proof of the love.*
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
